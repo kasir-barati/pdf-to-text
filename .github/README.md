@@ -1,4 +1,8 @@
-# PDF Text Extractor
+<p align="center">
+  <img src="../public/favicon.svg" width="128" height="128" alt="Fithara logo" />
+</p>
+
+<h1 align="center">PDF-to-Text</h1>
 
 A small web app to upload a PDF and get back its extracted text content, with no manual copy-pasting required.
 
